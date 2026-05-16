@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Premium fitness training, personal coaching, yoga & HIIT programs in Nizamabad. Modern equipment, expert trainers, transformation programs at FIT24 Fitness Studio, Vinayak Nagar.">
+<meta property="og:title" content="FIT24 Fitness Studio — Premium Gym in Nizamabad">
+<meta property="og:description" content="Transform your body. Transform your life. Join Nizamabad's premier fitness destination.">
+<title>FIT24 Fitness Studio — Premium Gym in Nizamabad</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #f5c518;
+    --gold-dark: #d4a017;
+    --red: #e63946;
+    --dark: #0a0a0a;
+    --dark2: #111111;
+    --dark3: #1a1a1a;
+    --dark4: #222222;
+    --gray: #888;
+    --light: #f0f0f0;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(245,197,24,0.15);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 10px;
+    text-decoration: none; color: var(--white);
+    font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 2px;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a {
+    color: #bbb; text-decoration: none; font-size: 0.8rem;
+    font-weight: 600; letter-spacing: 1px; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold); color: var(--dark);
+    padding: 8px 20px; border-radius: 4px;
+    text-decoration: none; font-weight: 700; font-size: 0.85rem;
+    letter-spacing: 1px; text-transform: uppercase;
+    transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--gold-dark); }
+  .nav-social { display: flex; gap: 12px; align-items: center; }
+  .nav-social a { color: #aaa; text-decoration: none; font-size: 1.1rem; transition: color 0.2s; }
+  .nav-social a:hover { color: var(--gold); }
+
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: 0.3s; }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000 0%, #111 40%, #1a0a00 100%);
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    padding: 100px 2rem 4rem;
+    position: relative; overflow: hidden;
+  }
+  #home::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url('https://fit24gym.lovable.app/assets/hero-bg-COAkx3GB.jpg') center/cover no-repeat;
+    opacity: 0.25;
+  }
+  #home::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.8) 100%);
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 800px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(245,197,24,0.15); border: 1px solid rgba(245,197,24,0.4);
+    color: var(--gold); padding: 6px 16px; border-radius: 20px;
+    font-size: 0.85rem; font-weight: 600; letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+  }
+  .hero-content h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 1; letter-spacing: 3px;
+    margin-bottom: 1.5rem;
+  }
+  .hero-content h1 span { color: var(--gold); }
+  .hero-content p {
+    font-size: 1.1rem; color: #ccc; line-height: 1.6;
+    margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto;
+  }
+  .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3rem; }
+  .btn-primary {
+    background: var(--gold); color: var(--dark);
+    padding: 14px 32px; border-radius: 4px; text-decoration: none;
+    font-weight: 800; font-size: 0.9rem; letter-spacing: 1.5px; text-transform: uppercase;
+    transition: all 0.2s;
+  }
+  .btn-primary:hover { background: var(--gold-dark); transform: translateY(-2px); }
+  .btn-outline {
+    border: 2px solid rgba(255,255,255,0.3); color: var(--white);
+    padding: 14px 32px; border-radius: 4px; text-decoration: none;
+    font-weight: 700; font-size: 0.9rem; letter-spacing: 1.5px; text-transform: uppercase;
+    transition: all 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+  .btn-whatsapp {
+    background: #25d366; color: var(--white);
+    padding: 14px 32px; border-radius: 4px; text-decoration: none;
+    font-weight: 700; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;
+    transition: all 0.2s;
+  }
+  .btn-whatsapp:hover { background: #1ebe5d; transform: translateY(-2px); }
+
+  .hero-stats {
+    display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;
+    position: relative; z-index: 2;
+  }
+  .stat { text-align: center; }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem;
+    color: var(--gold); letter-spacing: 2px;
+  }
+  .stat-label { font-size: 0.75rem; color: #888; letter-spacing: 1px; text-transform: uppercase; }
+
+  /* ── TICKER ── */
+  .ticker-wrap {
+    background: var(--gold); padding: 12px 0; overflow: hidden;
+    position: relative;
+  }
+  .ticker-track {
+    display: flex; gap: 3rem; white-space: nowrap;
+    animation: ticker 25s linear infinite;
+  }
+  .ticker-item {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 0.9rem; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--dark);
+  }
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 80px 2rem; }
+  .section-tag {
+    display: inline-block; background: rgba(245,197,24,0.1);
+    border: 1px solid rgba(245,197,24,0.3); color: var(--gold);
+    padding: 4px 14px; border-radius: 20px; font-size: 0.75rem;
+    font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    letter-spacing: 2px; margin-bottom: 1rem;
+  }
+  .section-title span { color: var(--gold); }
+  .section-sub { color: #888; font-size: 1rem; line-height: 1.6; max-width: 600px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+
+  /* ── ABOUT ── */
+  #about { background: var(--dark2); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+  }
+  .about-img { border-radius: 8px; overflow: hidden; position: relative; }
+  .about-img img { width: 100%; height: 500px; object-fit: cover; display: block; }
+  .about-badge {
+    position: absolute; bottom: -20px; right: -20px;
+    background: var(--gold); color: var(--dark);
+    padding: 20px; border-radius: 8px; text-align: center;
+  }
+  .about-badge-num {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; line-height: 1;
+  }
+  .about-badge-text { font-size: 0.7rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+  .about-features {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 2rem;
+  }
+  .feature-chip {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.06);
+    padding: 10px 14px; border-radius: 6px;
+    font-size: 0.85rem; font-weight: 500; color: #ccc;
+  }
+  .feature-chip::before { content: '✓'; color: var(--gold); font-weight: 700; }
+
+  /* ── SERVICES ── */
+  #services { background: var(--dark); }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;
+    margin-top: 3rem;
+  }
+  .service-card {
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 8px; padding: 2rem;
+    transition: all 0.3s; cursor: default;
+  }
+  .service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(245,197,24,0.1);
+  }
+  .service-icon {
+    width: 48px; height: 48px; background: rgba(245,197,24,0.1);
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; margin-bottom: 1rem;
+  }
+  .service-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.2rem; font-weight: 700; letter-spacing: 1px;
+    margin-bottom: 0.5rem; text-transform: uppercase;
+  }
+  .service-card p { color: #888; font-size: 0.9rem; line-height: 1.5; }
+
+  /* ── ZONES ── */
+  #zones { background: var(--dark2); }
+  .zones-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem;
+    margin-top: 3rem;
+  }
+  .zone-card {
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 8px; overflow: hidden; transition: all 0.3s;
+  }
+  .zone-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+  .zone-head {
+    background: linear-gradient(135deg, rgba(245,197,24,0.2), rgba(245,197,24,0.05));
+    padding: 2rem; font-size: 2rem; text-align: center;
+  }
+  .zone-body { padding: 1.5rem; }
+  .zone-body h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 1.1rem; letter-spacing: 1px;
+    text-transform: uppercase; margin-bottom: 0.5rem;
+  }
+  .zone-body p { color: #888; font-size: 0.85rem; line-height: 1.5; }
+  .zone-link {
+    display: inline-block; margin-top: 1rem;
+    color: var(--gold); font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase; text-decoration: none;
+  }
+
+  /* ── PLANS ── */
+  #plans { background: var(--dark); }
+  .plans-tabs { display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+  .plan-tab {
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.1);
+    color: #888; padding: 10px 24px; border-radius: 4px;
+    font-weight: 700; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .plan-tab.active { background: var(--gold); border-color: var(--gold); color: var(--dark); }
+  .plans-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .plan-card {
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 8px; padding: 2rem; position: relative; transition: all 0.3s;
+  }
+  .plan-card:hover { transform: translateY(-4px); border-color: rgba(245,197,24,0.3); }
+  .plan-card.popular {
+    border-color: var(--gold);
+    box-shadow: 0 0 30px rgba(245,197,24,0.15);
+  }
+  .popular-badge {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: var(--dark);
+    padding: 4px 16px; border-radius: 20px; font-size: 0.7rem; font-weight: 800;
+    letter-spacing: 1px; text-transform: uppercase; white-space: nowrap;
+  }
+  .plan-label {
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;
+  }
+  .plan-name {
+    font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; letter-spacing: 2px;
+    margin-bottom: 1rem;
+  }
+  .plan-price { margin-bottom: 1.5rem; }
+  .plan-price .amount {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; color: var(--gold);
+  }
+  .plan-price .period { color: #888; font-size: 0.85rem; }
+  .plan-features { list-style: none; margin-bottom: 1.5rem; }
+  .plan-features li {
+    padding: 6px 0; font-size: 0.88rem; color: #bbb;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .plan-features li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+  .plan-features li.no::before { content: '✗'; color: #555; }
+  .plan-features li.no { color: #555; }
+  .btn-plan {
+    display: block; text-align: center;
+    background: var(--gold); color: var(--dark);
+    padding: 12px; border-radius: 4px; text-decoration: none;
+    font-weight: 800; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;
+    transition: all 0.2s;
+  }
+  .btn-plan:hover { background: var(--gold-dark); }
+
+  /* ── PT ── */
+  #training { background: var(--dark2); }
+  .pt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .pt-reasons { list-style: none; }
+  .pt-reasons li {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+    font-weight: 500; font-size: 0.95rem;
+  }
+  .pt-num {
+    width: 36px; height: 36px; background: rgba(245,197,24,0.1);
+    border: 1px solid rgba(245,197,24,0.3); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Bebas Neue', sans-serif; font-size: 1rem; color: var(--gold);
+    flex-shrink: 0;
+  }
+  .pt-img img { width: 100%; height: 500px; object-fit: cover; border-radius: 8px; }
+
+  /* ── TIMINGS ── */
+  #timings { background: var(--dark); }
+  .timings-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .timing-card {
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 8px; padding: 2rem; text-align: center; transition: all 0.3s;
+  }
+  .timing-card:hover { border-color: var(--gold); }
+  .timing-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .timing-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 1rem; letter-spacing: 1px;
+    text-transform: uppercase; color: #888; margin-bottom: 0.5rem;
+  }
+  .timing-time {
+    font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem;
+    color: var(--gold); letter-spacing: 2px;
+  }
+  .timing-note { font-size: 0.8rem; color: #666; margin-top: 0.5rem; }
+
+  /* ── GALLERY ── */
+  #gallery { background: var(--dark2); }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 220px);
+    gap: 12px; margin-top: 3rem;
+  }
+  .gallery-item { border-radius: 8px; overflow: hidden; }
+  .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+  .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+  .gallery-item:hover img { transform: scale(1.05); }
+
+  /* ── TESTIMONIALS ── */
+  #testimonials { background: var(--dark); overflow: hidden; }
+  .reviews-track-wrap { overflow: hidden; margin-top: 3rem; }
+  .reviews-track {
+    display: flex; gap: 1.5rem;
+    animation: scroll 30s linear infinite;
+    width: max-content;
+  }
+  .reviews-track:hover { animation-play-state: paused; }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .review-card {
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 8px; padding: 1.5rem; width: 300px; flex-shrink: 0;
+  }
+  .review-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 0.75rem; }
+  .review-text { color: #bbb; font-size: 0.9rem; line-height: 1.6; margin-bottom: 1rem; font-style: italic; }
+  .reviewer { display: flex; align-items: center; gap: 10px; }
+  .reviewer-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--gold); color: var(--dark);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1rem;
+  }
+  .reviewer-name { font-weight: 700; font-size: 0.9rem; }
+  .reviewer-tag { color: #666; font-size: 0.75rem; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--dark2); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 3rem; }
+  .contact-info h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 1.2rem; letter-spacing: 1px;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem;
+  }
+  .contact-item { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+  .contact-icon {
+    width: 44px; height: 44px; background: rgba(245,197,24,0.1);
+    border: 1px solid rgba(245,197,24,0.2); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; flex-shrink: 0;
+  }
+  .contact-label { font-size: 0.75rem; color: #666; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+  .contact-val { font-size: 0.95rem; color: #ccc; }
+  .contact-val a { color: var(--gold); text-decoration: none; }
+  .contact-val a:hover { text-decoration: underline; }
+  .contact-btns { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+  .map-frame {
+    border-radius: 8px; overflow: hidden; height: 350px;
+  }
+  .map-frame iframe { width: 100%; height: 100%; border: none; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #050505; border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 3rem 2rem 1.5rem;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem; max-width: 1200px; margin: 0 auto 2rem;
+  }
+  .footer-brand p {
+    color: #666; font-size: 0.9rem; line-height: 1.7;
+    margin: 1rem 0; max-width: 300px;
+  }
+  .footer-quote {
+    font-style: italic; color: #555; font-size: 0.85rem;
+    border-left: 2px solid var(--gold); padding-left: 12px; margin-top: 1rem;
+  }
+  .footer-social { display: flex; gap: 12px; margin-top: 1rem; }
+  .footer-social a {
+    width: 40px; height: 40px; border-radius: 8px;
+    background: var(--dark3); border: 1px solid rgba(255,255,255,0.08);
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none; font-size: 1rem; transition: all 0.2s;
+  }
+  .footer-social a:hover { background: var(--gold); border-color: var(--gold); }
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2rem; letter-spacing: 3px;
+    color: var(--white); margin-bottom: 0.25rem;
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-sub-brand { font-size: 0.7rem; color: #555; letter-spacing: 3px; text-transform: uppercase; }
+  .footer-links h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 0.9rem; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--white); margin-bottom: 1.2rem;
+  }
+  .footer-links ul { list-style: none; }
+  .footer-links li { margin-bottom: 8px; }
+  .footer-links a { color: #666; text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom {
+    max-width: 1200px; margin: 0 auto;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 1.5rem; text-align: center;
+    color: #444; font-size: 0.8rem;
+  }
+
+  /* ── WHATSAPP FLOAT ── */
+  .wa-float {
+    position: fixed; bottom: 2rem; right: 2rem; z-index: 999;
+    background: #25d366; width: 56px; height: 56px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none; font-size: 1.8rem; color: white;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.4); }
+    70% { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+    100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .nav-links, .nav-cta, .nav-social { display: none; }
+    .hamburger { display: flex; }
+    .about-grid, .pt-grid, .contact-grid { grid-template-columns: 1fr; }
+    .about-img img, .pt-img img { height: 300px; }
+    .about-badge { bottom: 10px; right: 10px; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+    .gallery-item:first-child { grid-column: span 2; grid-row: span 1; }
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .hero-stats { gap: 1.5rem; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 60px 1rem; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-item:first-child { grid-column: span 1; }
+    .plans-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Mobile nav */
+  .mobile-menu {
+    display: none; position: fixed; inset: 0; z-index: 999;
+    background: var(--dark2); flex-direction: column; align-items: center; justify-content: center;
+    gap: 2rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: var(--white); text-decoration: none; font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem; letter-spacing: 3px;
+  }
+  .mobile-menu a:hover { color: var(--gold); }
+  .close-menu {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    background: none; border: none; color: var(--white);
+    font-size: 2rem; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">
+    <span>FIT24</span>&nbsp;FITNESS STUDIO
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#zones">Zones</a></li>
+    <li><a href="#plans">Plans</a></li>
+    <li><a href="#training">PT</a></li>
+    <li><a href="#timings">Timings</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:1rem;">
+    <div class="nav-social">
+      <a href="https://wa.me/919032372999" target="_blank" title="WhatsApp">💬</a>
+      <a href="https://www.instagram.com/fit24fitnessstudio?igsh=cm5lbmFzbjU1NGpl" target="_blank" title="Instagram">📸</a>
+    </div>
+    <a href="#plans" class="nav-cta">Join Now</a>
+    <div class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu">
+  <button class="close-menu" onclick="document.querySelector('.mobile-menu').classList.remove('open')">✕</button>
+  <a href="#home" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Home</a>
+  <a href="#about" onclick="document.querySelector('.mobile-menu').classList.remove('open')">About</a>
+  <a href="#services" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Services</a>
+  <a href="#zones" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Zones</a>
+  <a href="#plans" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Plans</a>
+  <a href="#training" onclick="document.querySelector('.mobile-menu').classList.remove('open')">PT</a>
+  <a href="#timings" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Timings</a>
+  <a href="#gallery" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Gallery</a>
+  <a href="#testimonials" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Reviews</a>
+  <a href="#contact" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-content">
+    <div class="hero-badge">⭐ 4.8 on Google · 114 Reviews</div>
+    <h1>Transform Your Body.<br><span>Transform Your Life.</span></h1>
+    <p>Premium Fitness Training, Personal Coaching, Yoga & HIIT Programs in Nizamabad.</p>
+    <div class="hero-btns">
+      <a href="#plans" class="btn-primary">Join Now</a>
+      <a href="#contact" class="btn-outline">Book Free Trial</a>
+      <a href="https://wa.me/919032372999" target="_blank" class="btn-whatsapp">💬 WhatsApp Us</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Members Joined</div></div>
+      <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Certified Trainers</div></div>
+      <div class="stat"><div class="stat-num">200+</div><div class="stat-label">Transformations</div></div>
+      <div class="stat"><div class="stat-num">114</div><div class="stat-label">Positive Reviews</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item">Strength</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Cardio</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Yoga</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">HIIT</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Hyrox</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">CrossFit</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Personal Training</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Nutrition</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Transformation</span>
+    <span class="ticker-item">★</span>
+    <!-- duplicate for seamless loop -->
+    <span class="ticker-item">Strength</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Cardio</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Yoga</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">HIIT</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Hyrox</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">CrossFit</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Personal Training</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Nutrition</span>
+    <span class="ticker-item">★</span>
+    <span class="ticker-item">Transformation</span>
+    <span class="ticker-item">★</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="https://fit24gym.lovable.app/assets/gym-strength-CQ7mM3_O.jpg" alt="FIT24 Strength Zone">
+        <div class="about-badge">
+          <div class="about-badge-num">5+</div>
+          <div class="about-badge-text">Years of Excellence</div>
+        </div>
+      </div>
+      <div>
+        <div class="section-tag">About FIT24</div>
+        <h2 class="section-title">Nizamabad's Premier <span>Fitness Destination</span></h2>
+        <p class="section-sub">FIT24 Fitness Studio is more than a gym — it's a community built around discipline, strength and transformation. With state-of-the-art equipment, expert trainers, and programs for every goal, we make elite fitness accessible.</p>
+        <div class="about-features">
+          <div class="feature-chip">Modern Equipment</div>
+          <div class="feature-chip">Expert Trainers</div>
+          <div class="feature-chip">Weight Training</div>
+          <div class="feature-chip">Cardio</div>
+          <div class="feature-chip">Personal Training</div>
+          <div class="feature-chip">Nutrition Guidance</div>
+          <div class="feature-chip">Yoga Classes</div>
+          <div class="feature-chip">HIIT Workouts</div>
+          <div class="feature-chip">Hyrox Training</div>
+          <div class="feature-chip">Friendly Environment</div>
+          <div class="feature-chip">Body Transformations</div>
+          <div class="feature-chip">A/C Studio</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-tag">What We Offer</div>
+    <h2 class="section-title">Programs Built To <span>Push Limits</span></h2>
+    <p class="section-sub">From beginner-friendly classes to elite athletic conditioning — we have it all.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🏋️</div>
+        <h3>Personal Training</h3>
+        <p>1-on-1 coaching with certified experts to crush your goals.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💪</div>
+        <h3>Weight Training</h3>
+        <p>Premium racks, dumbbells & free weights for serious lifters.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🚴</div>
+        <h3>Cardio Training</h3>
+        <p>Treadmills, bikes & climbers to torch calories.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔥</div>
+        <h3>CrossFit Training</h3>
+        <p>High-intensity functional movements that build elite athletes.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🥗</div>
+        <h3>Nutrition Guidance</h3>
+        <p>Custom diet plans aligned with your training & goals.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧘</div>
+        <h3>Yoga Sessions</h3>
+        <p>Mobility, balance and breathwork for body & mind.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>HIIT Training</h3>
+        <p>Short, brutal, effective. Maximum burn in minimum time.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏃</div>
+        <h3>Hyrox Training</h3>
+        <p>Race-style endurance & strength conditioning programs.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📉</div>
+        <h3>Fat Loss Programs</h3>
+        <p>Structured plans engineered for visible, lasting results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONES -->
+<section id="zones">
+  <div class="container">
+    <div class="section-tag">Train Anywhere</div>
+    <h2 class="section-title">Explore Our <span>Gym Zones</span></h2>
+    <div class="zones-grid">
+      <div class="zone-card">
+        <div class="zone-head">🏋️</div>
+        <div class="zone-body">
+          <h3>Strength Zone</h3>
+          <p>Heavy plates, racks & dumbbells from 2.5kg to 50kg+.</p>
+          <a href="#contact" class="zone-link">Visit Zone →</a>
+        </div>
+      </div>
+      <div class="zone-card">
+        <div class="zone-head">🚴</div>
+        <div class="zone-body">
+          <h3>Cardio Area</h3>
+          <p>Premium cardio machines under cinematic gym lighting.</p>
+          <a href="#contact" class="zone-link">Visit Zone →</a>
+        </div>
+      </div>
+      <div class="zone-card">
+        <div class="zone-head">⚡</div>
+        <div class="zone-body">
+          <h3>Functional Training</h3>
+          <p>Battle ropes, slam balls, sleds — train like an athlete.</p>
+          <a href="#contact" class="zone-link">Visit Zone →</a>
+        </div>
+      </div>
+      <div class="zone-card">
+        <div class="zone-head">🧘</div>
+        <div class="zone-body">
+          <h3>Yoga & Meditation</h3>
+          <p>A serene zone for yoga, mobility and recovery.</p>
+          <a href="#contact" class="zone-link">Visit Zone →</a>
+        </div>
+      </div>
+      <div class="zone-card">
+        <div class="zone-head">🏆</div>
+        <div class="zone-body">
+          <h3>Personal Training Zone</h3>
+          <p>Private coaching space with elite equipment.</p>
+          <a href="#contact" class="zone-link">Visit Zone →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section id="plans">
+  <div class="container">
+    <div class="section-tag">Membership Plans</div>
+    <h2 class="section-title">Choose Your <span>Commitment</span></h2>
+    <p class="section-sub">Transparent pricing. No hidden fees. Cancel anytime.</p>
+
+    <div style="margin-top:2rem;">
+      <h3 style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.3rem;letter-spacing:2px;text-transform:uppercase;color:#888;margin-bottom:1.5rem;">🏋️ Gym Membership</h3>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <div class="plan-label">Gym Plan</div>
+          <div class="plan-name">Monthly</div>
+          <div class="plan-price"><span class="amount">₹3,000</span><span class="period">/month</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li class="no">Group sessions</li>
+            <li class="no">Locker access</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+        <div class="plan-card popular">
+          <div class="popular-badge">Popular</div>
+          <div class="plan-label">Gym Plan</div>
+          <div class="plan-name">Quarterly</div>
+          <div class="plan-price"><span class="amount">₹7,500</span><span class="period">/3 months</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li class="no">Group sessions</li>
+            <li class="no">Locker access</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+        <div class="plan-card">
+          <div class="plan-label">Gym Plan</div>
+          <div class="plan-name">Half Yearly</div>
+          <div class="plan-price"><span class="amount">₹12,000</span><span class="period">/6 months</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li class="no">Group sessions</li>
+            <li class="no">Locker access</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+        <div class="plan-card">
+          <div class="plan-label">Gym Plan</div>
+          <div class="plan-name">Yearly</div>
+          <div class="plan-price"><span class="amount">₹20,000</span><span class="period">/year</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li class="no">Group sessions</li>
+            <li class="no">Locker access</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:3rem;">
+      <h3 style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.3rem;letter-spacing:2px;text-transform:uppercase;color:#888;margin-bottom:1.5rem;">🏆 Personal Training</h3>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <div class="plan-label">PT Plan</div>
+          <div class="plan-name">Monthly</div>
+          <div class="plan-price"><span class="amount">₹5,000</span><span class="period">/month</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>1-on-1 trainer</li>
+            <li>Custom diet plan</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+        <div class="plan-card popular">
+          <div class="popular-badge">Popular</div>
+          <div class="plan-label">PT Plan</div>
+          <div class="plan-name">Quarterly</div>
+          <div class="plan-price"><span class="amount">₹12,000</span><span class="period">/3 months</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>1-on-1 trainer</li>
+            <li>Custom diet plan</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+        <div class="plan-card">
+          <div class="plan-label">PT Plan</div>
+          <div class="plan-name">Half Yearly</div>
+          <div class="plan-price"><span class="amount">₹20,000</span><span class="period">/6 months</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>1-on-1 trainer</li>
+            <li>Custom diet plan</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+        <div class="plan-card">
+          <div class="plan-label">PT Plan</div>
+          <div class="plan-name">Annually</div>
+          <div class="plan-price"><span class="amount">₹36,000</span><span class="period">/year</span></div>
+          <ul class="plan-features">
+            <li>Full gym access</li>
+            <li>All equipment included</li>
+            <li>1-on-1 trainer</li>
+            <li>Custom diet plan</li>
+          </ul>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-plan">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERSONAL TRAINING -->
+<section id="training">
+  <div class="container">
+    <div class="pt-grid">
+      <div>
+        <div class="section-tag">Personal Training</div>
+        <h2 class="section-title">Why <span>PT Wins</span></h2>
+        <p class="section-sub" style="margin-bottom:2rem;">The fastest path to your goal. Private coaching, custom programs, and accountability that delivers transformation — not just workouts.</p>
+        <ul class="pt-reasons">
+          <li><div class="pt-num">1</div>Expert Instruction</li>
+          <li><div class="pt-num">2</div>Injury Prevention</li>
+          <li><div class="pt-num">3</div>Goal Achievement</li>
+          <li><div class="pt-num">4</div>Efficient Workouts</li>
+          <li><div class="pt-num">5</div>Accountability & Motivation</li>
+          <li><div class="pt-num">6</div>Fun & Challenging Exercises</li>
+          <li><div class="pt-num">7</div>Personalized Workout & Diet Plans</li>
+        </ul>
+      </div>
+      <div class="pt-img">
+        <img src="https://fit24gym.lovable.app/assets/gym-functional-D4YgrJEB.jpg" alt="Personal training at FIT24">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMINGS -->
+<section id="timings">
+  <div class="container">
+    <div class="section-tag">Open 7 Days</div>
+    <h2 class="section-title">Gym <span>Timings</span></h2>
+    <div class="timings-grid">
+      <div class="timing-card">
+        <div class="timing-icon">🌅</div>
+        <div class="timing-label">Morning Batch</div>
+        <div class="timing-time">6:00 AM – 12:00 PM</div>
+      </div>
+      <div class="timing-card">
+        <div class="timing-icon">🌆</div>
+        <div class="timing-label">Evening Batch</div>
+        <div class="timing-time">5:00 PM – 9:30 PM</div>
+      </div>
+      <div class="timing-card">
+        <div class="timing-icon">☀️</div>
+        <div class="timing-label">Sunday Morning</div>
+        <div class="timing-time">6:00 AM – 12:00 PM</div>
+      </div>
+      <div class="timing-card">
+        <div class="timing-icon">🌙</div>
+        <div class="timing-label">Sunday Evening</div>
+        <div class="timing-time">Closed</div>
+      </div>
+      <div class="timing-card">
+        <div class="timing-icon">🧘</div>
+        <div class="timing-label">Yoga Sessions</div>
+        <div class="timing-time">Morning & Evening</div>
+      </div>
+      <div class="timing-card">
+        <div class="timing-icon">🏆</div>
+        <div class="timing-label">Personal Training</div>
+        <div class="timing-time">By Appointment</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-tag">The Studio</div>
+    <h2 class="section-title">Inside <span>FIT24</span></h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://fit24gym.lovable.app/assets/gym-strength-CQ7mM3_O.jpg" alt="FIT24 gallery 1">
+      </div>
+      <div class="gallery-item">
+        <img src="https://fit24gym.lovable.app/assets/gym-functional-D4YgrJEB.jpg" alt="FIT24 gallery 2">
+      </div>
+      <div class="gallery-item">
+        <img src="https://fit24gym.lovable.app/assets/gym-yoga-BuVMcoG4.jpg" alt="FIT24 gallery 3">
+      </div>
+      <div class="gallery-item">
+        <img src="https://fit24gym.lovable.app/assets/gym-floor-CTnY9jeR.jpg" alt="FIT24 gallery 4">
+      </div>
+      <div class="gallery-item">
+        <img src="https://fit24gym.lovable.app/assets/gym-reception-CzUhdyZU.jpg" alt="FIT24 gallery 5">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-tag">Member Stories</div>
+    <h2 class="section-title">What Our <span>Family Says</span></h2>
+  </div>
+  <div class="reviews-track-wrap">
+    <div class="reviews-track">
+      <!-- set 1 -->
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">FIT24 changed my life. Lost 18kg in 6 months with their PT program. Trainers are incredible.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">R</div>
+          <div><div class="reviewer-name">Rahul K.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best gym in Nizamabad. The yoga sessions are amazing and the equipment is top-tier.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">P</div>
+          <div><div class="reviewer-name">Priya S.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Gained 8kg of muscle. The personalized diet and workout plans actually work.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">A</div>
+          <div><div class="reviewer-name">Arjun M.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Friendly trainers, clean facility, premium vibe. Worth every rupee.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">S</div>
+          <div><div class="reviewer-name">Sneha R.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The HIIT and Hyrox training pushed me past my limits. Highly recommend.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">V</div>
+          <div><div class="reviewer-name">Vikram T.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Joined for fat loss, stayed for the community. FIT24 feels like family.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">A</div>
+          <div><div class="reviewer-name">Anjali D.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <!-- set 2 (duplicate for seamless scroll) -->
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">FIT24 changed my life. Lost 18kg in 6 months with their PT program. Trainers are incredible.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">R</div>
+          <div><div class="reviewer-name">Rahul K.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best gym in Nizamabad. The yoga sessions are amazing and the equipment is top-tier.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">P</div>
+          <div><div class="reviewer-name">Priya S.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Gained 8kg of muscle. The personalized diet and workout plans actually work.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">A</div>
+          <div><div class="reviewer-name">Arjun M.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Friendly trainers, clean facility, premium vibe. Worth every rupee.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">S</div>
+          <div><div class="reviewer-name">Sneha R.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The HIIT and Hyrox training pushed me past my limits. Highly recommend.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">V</div>
+          <div><div class="reviewer-name">Vikram T.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Joined for fat loss, stayed for the community. FIT24 feels like family.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">A</div>
+          <div><div class="reviewer-name">Anjali D.</div><div class="reviewer-tag">Verified Member</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-title">Start Your <span>Journey Today</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Contact Details</h3>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-val">Vinayak Nagar Street, Ganesh Colony, FCI Colony, Nizamabad, Telangana 503003</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Call Us</div>
+            <div class="contact-val">
+              <a href="tel:9032372999">+91 90323 72999</a><br>
+              <a href="tel:9121342424">+91 91213 42424</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <div class="contact-label">WhatsApp</div>
+            <div class="contact-val"><a href="https://wa.me/919032372999" target="_blank">+91 90323 72999</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📸</div>
+          <div>
+            <div class="contact-label">Instagram</div>
+            <div class="contact-val">
+              <a href="https://www.instagram.com/fit24fitnessstudio?igsh=cm5lbmFzbjU1NGpl" target="_blank">@fit24fitnessstudio</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-btns">
+          <a href="tel:9032372999" class="btn-primary">📞 Call Now</a>
+          <a href="https://wa.me/919032372999" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3788.0!2d78.0!3d18.67!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDQwJzEyLjAiTiA3OMKwMDAnMzYuMCJF!5e0!3m2!1sen!2sin!4v1678900000000!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="FIT24 Location Map">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo"><span>FIT24</span> FITNESS STUDIO</div>
+      <div class="footer-sub-brand">Nizamabad</div>
+      <p>Nizamabad's premier fitness destination. Transform your body and transform your life with expert coaching and state-of-the-art facilities.</p>
+      <div class="footer-quote">"The pain you feel today will be the strength you feel tomorrow."</div>
+      <div class="footer-social">
+        <a href="https://wa.me/919032372999" target="_blank" title="WhatsApp">💬</a>
+        <a href="https://www.instagram.com/fit24fitnessstudio?igsh=cm5lbmFzbjU1NGpl" target="_blank" title="Instagram">📸</a>
+        <a href="tel:9032372999" title="Call">📞</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#timings">Timings</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Vinayak Nagar, FCI Colony</a></li>
+        <li><a href="#">Nizamabad, Telangana 503003</a></li>
+        <li><a href="tel:9032372999">+91 90323 72999</a></li>
+        <li><a href="tel:9121342424">+91 91213 42424</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 FIT24 Fitness Studio. All rights reserved.
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919032372999" target="_blank" class="wa-float" title="Chat on WhatsApp">💬</a>
+
+</body>
+</html>
